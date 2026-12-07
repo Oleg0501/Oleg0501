@@ -38,3 +38,23 @@ https://github.com/Oleg0501/moonsteel-saga
  Каждый квест разделяется на квест-степы.
  
 ![Скриншот игры](Screenshots/Quest_View.png)<br>
+
+**Система интерактивных объектов**<br>
+Персонаж может взаимодействовать с объектами окружения разного типа, приходя к разному результату. Например можно вступить в диалог с другим персонажем локации, подобрать вещи, войти в дом или пещеру.
+
+![Скриншот игры](Screenshots/Interact_Npc_Dialog.png)<br>
+
+![Скриншот игры](Screenshots/Interact_Result_Dialog_Npc.png)<br>
+
+![Скриншот игры](Screenshots/interact_dungeon_enter.png)<br>
+
+![Скриншот игры](Screenshots/Interact_Result_Dungeon.png)<br>
+
+**Система спавнеров мобов**<br>
+По всей локации распространены спавнеры мобов, с которыми вступает в схватку персонаж.
+
+![Скриншот игры](Screenshots/Mob_Fight_1.png)<br>
+
+![Скриншот игры](Screenshots/Mob_Fight_2.png)<br>
+
+![Скриншот игры](Screenshots/Mob_Fight_3.png)<br>
