@@ -1,4 +1,4 @@
-## Добро пожаловать в репозиторий с демонстрацией разработки моей игры👋
+## Демонстрационный репозиторий Moonsteel Saga👋
 [🎬 Видео с примерами геймплея-1](https://drive.google.com/file/d/1PNKDttSdC9amDdgD7SlUfcFkFKjC12S5/view?usp=drive_link)<br>
 [🎬 Видео с примерами геймплея-2](https://drive.google.com/file/d/19WDB8Qsxo5DFiMF_4uZb-F-iorkP_zF1/view?usp=drive_link)
 ## Ссылка на основной репозиторий разработки с исходным кодом:
